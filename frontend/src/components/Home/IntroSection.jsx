@@ -1,13 +1,13 @@
 import React, { useRef } from "react";
 import { useNavigate, useLocation } from 'react-router-dom';
 import { motion, useScroll, useTransform, useSpring } from "framer-motion"; 
-import profilePhoto from '../../assets/Alpha-pro.png';
+import profilePhoto from '../../assets/Business-man-removedbg.png';
 import { products } from "../Products&Projects/data/products";
 
 const IMAGE_SETTINGS = {
   scale: 1.2,
   xOffset: "0%",
-  yOffset: "0%",
+  yOffset: "5%",
 };
 
 

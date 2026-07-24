@@ -110,7 +110,7 @@ const ClientReview = () => {
 
   return (
     // CHANGED: Removed 'min-h-screen', reduced 'py-10' to 'py-8'
-    <div className="w-full bg-white flex flex-col items-center justify-center py-8 font-sans overflow-hidden">
+    <div id="client-review" className="w-full bg-white flex flex-col items-center justify-center py-8 font-sans overflow-hidden">
       
       {/* Title */}
       {/* CHANGED: Reduced 'mb-16' to 'mb-8' */}
