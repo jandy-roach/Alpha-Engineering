@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion"; 
 
 /* 
@@ -133,6 +134,8 @@ const decorativeFloat = {
 };
 
 const FeedbackSection = () => {
+  const navigate = useNavigate();
+
   return (
     <section className="w-full bg-[#fcfcfc] py-10 md:py-14 overflow-hidden relative">
       {/* Decorative floating elements */}
@@ -188,7 +191,7 @@ const FeedbackSection = () => {
               <motion.button
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => window.location.href = '/projects#client-review'}
+                onClick={() => navigate('/projects#client-review')}
                 className="bg-gradient-to-r from-[#ff8a00] to-[#f3701f] text-white text-sm font-medium py-2.5 px-7 rounded-full shadow-lg shadow-orange-500/30 transition-shadow duration-300 hover:shadow-orange-500/50 cursor-pointer"
               >
                 View More
