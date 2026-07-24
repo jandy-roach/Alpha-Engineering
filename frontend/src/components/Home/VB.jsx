@@ -1,4 +1,5 @@
 import React, { useRef } from "react";
+import video from "../../assets/Alpha-Engineering-video2.mp4";
 import QualityStatsSection from "./QualityStatsSection";
 import BrochureSection from "./BrochureSection";
 import FeedbackSection from "./FeedbackSection";
@@ -19,7 +20,7 @@ const VB = () => {
           playsInline
           className="w-full h-full object-cover"
         >
-          <source src="/src/assets/Alpha-Engineering-video2.mp4" type="video/mp4" />
+          <source src={video} type="video/mp4" />
         </video>
 
         {/* Optional dark overlay to make navbar text visible */}
